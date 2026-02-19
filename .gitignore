@@ -1,0 +1,8 @@
+# Node modules
+node_modules/
+
+# Frontend build folder
+frontendapp/build/
+
+# Environment files with secrets
+Backend/.env
